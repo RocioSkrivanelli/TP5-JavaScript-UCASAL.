@@ -1,0 +1,84 @@
+body {
+    background-color: #001b3a; /* Azul marino */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Tarjeta del formulario */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    text-align: center;
+    color: #001b3a;
+    margin-top: 0;
+}
+
+/* Etiquetas e Inputs */
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Asegura que el padding no agrande el input */
+    background-color: #ffffff; /* Campos blancos */
+}
+
+input:focus {
+    outline: none;
+    border-color: #004a99;
+    box-shadow: 0 0 5px rgba(0, 74, 153, 0.2);
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #004a99;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #002d5c;
+}
+
+/* Mensajes de error */
+#mensaje {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre-line; /* Para que los saltos de línea de JS se vean */
+}
+
+.error {
+    color: #cc0000;
+}
+
+.success {
+    color: #008000;
+    font-weight: bold;
+}
